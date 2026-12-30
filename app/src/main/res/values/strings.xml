@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الوقاية والأمن HSE</string>
+    <string name="notification_channel_name">تذكيرات المهام غير المكتملة (HSE)</string>
+    <string name="notification_channel_desc">إشعارات دورية كل ساعتين خلال ساعات العمل لتذكيرك بالمهام والأشغال غير المكتملة</string>
+    <string name="ongoing_channel_name">متابعة المهام الدائمة (HSE)</string>
+    <string name="ongoing_channel_desc">إشعار دائم هادئ يعرض عدد المهام غير المكتملة خلال أوقات العمل</string>
+</resources>

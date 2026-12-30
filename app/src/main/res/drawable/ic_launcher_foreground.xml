@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background circle/rect handled by adaptive background -->
+    <path
+        android:fillColor="#059669"
+        android:pathData="M54,20L27,32V52C27,69.5 38.5,85.5 54,90C69.5,85.5 81,69.5 81,52V32L54,20Z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M54,25L32,35V52C32,66.8 41.4,80.4 54,84.6V25Z" />
+    <!-- White safety cross / shield emblem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,41H58V50H67V58H58V67H50V58H41V50H50V41Z" />
+</vector>
